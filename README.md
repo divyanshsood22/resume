@@ -11,9 +11,7 @@ A fully automated resume system that allows me to easily customize my resume and
 
 
 > [!IMPORTANT]
-> Prerequisites :
-> [Git](https://git-scm.com/) <br>
-> [Docker](https://docs.docker.com/)
+> Prerequisites : [Git](https://git-scm.com/) | [Docker](https://docs.docker.com/)
 
 <br>
 
