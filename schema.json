@@ -1,0 +1,190 @@
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Person",
+            "@id": "https://thesood.dev",
+            "name": "Divyansh Sood",
+            "alternateName": "kairo",
+            "jobTitle": "Student",
+            "email": "divyanshsood22@gmail.com",
+            "url": "https://thesood.dev",
+            "sameAs": [
+                "https://github.com/divyanshsood22",
+                "https://www.linkedin.com/in/divyanshsood22"
+            ],
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Palampur",
+                "addressRegion": "Himachal Pradesh",
+                "addressCountry": "IN"
+            },
+            "studentOf": {
+                "@type": "CollegeOrUniversity",
+                "name": "Graphic Era Deemed To Be University",
+                "url": "https://geu.ac.in"
+            },
+            "knowsAbout": [
+                "C",
+                "C++",
+                "Java",
+                "HTML/CSS",
+                "Tailwind CSS",
+                "Node.js",
+                "Git",
+                "Docker",
+                "Linux",
+                "LaTeX"
+            ],
+            "workExample": [
+                {
+                    "@type": "SoftwareSourceCode",
+                    "name": "SwiftBites",
+                    "url": "https://github.com/divyanshsood22/SwiftBites",
+                    "programmingLanguage": [
+                        "Java",
+                        "Spring Boot",
+                        "Tailwind CSS",
+                        "Bootstrap"
+                    ]
+                },
+                {
+                    "@type": "SoftwareSourceCode",
+                    "name": "DruVeda",
+                    "url": "https://druveda.com",
+                    "programmingLanguage": [
+                        "Node.js",
+                        "React",
+                        "Bootstrap",
+                        "Odoo Database",
+                        "Razorpay API"
+                    ]
+                },
+                {
+                    "@type": "SoftwareSourceCode",
+                    "name": "Automated Resume",
+                    "url": "https://github.com/divyanshsood22/Resume",
+                    "programmingLanguage": [
+                        "LaTeX",
+                        "JSON",
+                        "GitHub Actions",
+                        "Docker"
+                    ]
+                },
+                {
+                    "@type": "SoftwareSourceCode",
+                    "name": "Sorting Algorithm Visualizer",
+                    "url": "https://divyanshsood22.github.io/sorting-visualizer/",
+                    "programmingLanguage": [
+                        "JavaScript",
+                        "HTML",
+                        "CSS"
+                    ]
+                }
+            ],
+            "copyrightYear": 2026,
+            "dateCreated": "2026",
+            "dateModified": "2026",
+            "copyrightHolder": {
+                "@type": "Person",
+                "name": "Divyansh Sood"
+            },
+            "license": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        {
+            "@type": "CreativeWork",
+            "@id": "https://divyanshsood22.github.io/resume/",
+            "name": "Divyansh Sood - Resume",
+            "alternateName": [
+                "Divyansh Sood - CV",
+                "Divyansh Sood - Curriculum Vitae"
+            ],
+            "about": {
+                "@id": "https://divyanshsood22.github.io"
+            },
+            "hasPart": [
+                {
+                    "@type": "ItemList",
+                    "name": "Education",
+                    "alternateName": [
+                        "Academic Background",
+                        "Qualifications",
+                        "Academic History"
+                    ],
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "name": "Graphic Era Deemed To Be University - B.Tech in Computer Science and Engineering"
+                        }
+                    ]
+                },
+                {
+                    "@type": "ItemList",
+                    "name": "Technical Skills",
+                    "alternateName": [
+                        "Skills",
+                        "Core Competencies",
+                        "Technologies",
+                        "Tech Stack",
+                        "Expertise"
+                    ],
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "name": "Languages: C, C++, Java, HTML/CSS"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 2,
+                            "name": "Frameworks: Spring Boot, Tailwind CSS, Bootstrap"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 3,
+                            "name": "Tools: Git, Docker, Linux, Typst, LaTeX"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 4,
+                            "name": "Soft Skills: Leadership, Team Coordination, Problem Solving, Presentation"
+                        }
+                    ]
+                },
+                {
+                    "@type": "ItemList",
+                    "name": "Projects",
+                    "alternateName": [
+                        "Personal Projects",
+                        "Portfolio",
+                        "Open Source Work",
+                        "Side Projects"
+                    ],
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "name": "SwiftBites"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 2,
+                            "name": "DruVeda Website"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 3,
+                            "name": "Automated Resume"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 4,
+                            "name": "Sorting Algorithm Visualizer"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

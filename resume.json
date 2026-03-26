@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Divyansh Sood",
+    "label": "Student",
+    "email": "divyanshsood22@gmail.com",
+    "url": "https://thesood.dev/",
+    "summary": "Aspiring software developer with a strong foundation in computer science and a passion for creating innovative solutions. Proficient in multiple programming languages and frameworks, with experience in both frontend and backend development. Eager to contribute to impactful projects and continuously learn and grow in the field of software engineering.",
+    "location": {
+      "city": "Palampur",
+      "region": "Himachal Pradesh",
+      "countryCode": "IN"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "divyanshsood22",
+        "url": "https://github.com/divyanshsood22"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "divyanshsood22",
+        "url": "https://www.linkedin.com/in/divyanshsood22"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Graphic Era University",
+      "url": "https://geu.ac.in/",
+      "area": "Computer Science and Engineering",
+      "studyType": "B.Tech",
+      "endDate": "2028-06"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": ["C", "C++", "Java", "HTML/CSS"]
+    },
+    {
+      "name": "Frameworks",
+      "keywords": [
+        "Spring Boot",
+        "Tailwind CSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "name": "Tools",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "Docker",
+        "Linux",
+        "LaTeX",
+        "Figma",
+        "Vercel",
+        "Postman"
+      ]
+    },
+    {
+      "name": "Soft Skills",
+      "keywords": [
+        "Leadership",
+        "Team Coordination",
+        "Problem Solving",
+        "Presentation"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "SwiftBites",
+      "url": "https://github.com/divyanshsood22/SwiftBites",
+      "roles": ["Creator"],
+      "keywords": ["Node.js", "React", "Postman", "H2 Database", "Spring Boot"]
+    },
+    {
+      "name": "DruVeda",
+      "url": "https://druveda.com",
+      "roles": ["Developer"],
+      "keywords": ["Node.js", "React", "Vercel", "Figma", "Bootstrap", "Odoo Database", "Razorpay API"]
+    },
+    {
+      "name": "AutoMated Resume",
+      "url": "https://github.com/divyanshsood22/resume",
+      "roles": ["Creator"],
+      "keywords": ["LaTeX", "JSON", "GitHub Actions", "Docker", "CI/CD"]
+    },
+    {
+      "name": "Portfolio Website",
+      "url": "https://divyanshsood22.github.io/portfolio/",
+      "roles": ["Creator"],
+      "keywords": ["JavaScript", "HTML", "CSS"]
+    },
+    {
+      "name": "Sorting Algorithm Visualizer",
+      "url": "https://divyanshsood22.github.io/sorting-visualizer/",
+      "roles": ["Creator"],
+      "keywords": ["JavaScript", "HTML", "CSS"]
+    }
+  ],
+  "meta": {
+    "canonical": "https://thesood.dev/",
+    "version": "v1.0.0",
+    "lastModified": "2026-03-26"
+  }
+}
