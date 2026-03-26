@@ -9,6 +9,7 @@ on:
       - "**.sty"
       - "**.json"
       - ".docker/**"
+      - ".github/**"
   workflow_dispatch:
 
 jobs:
