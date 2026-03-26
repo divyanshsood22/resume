@@ -11,6 +11,7 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{microtype}
 
 % fontawesome
 \usepackage{fontawesome5}
@@ -38,7 +39,7 @@
 
 % custom font
 \usepackage{fontspec}
-\setmainfont{Open Sans}
+\setmainfont{TeX Gyre Heros}
 %% Only if the base font of the document is to be sans serif
 
 \makeatletter
@@ -91,7 +92,7 @@
     \end{tabular*}\vspace{-4pt}
 }
 
-\renewcommand{\resumeProjectHeading}[2]{
+\newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
       \textbf{\normalsize #1} & {\color{dark-grey}\small #2} \\
