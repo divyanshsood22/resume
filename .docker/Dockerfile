@@ -5,7 +5,8 @@ RUN apt-get update && apt-get install -y \
     fonts-dejavu \
     fonts-liberation
 
-RUN tlmgr update --self && \
+RUN tlmgr option repository https://mirror.ctan.org/systems/texlive/tlnet && \
+    (tlmgr update --self || true) && \
     tlmgr install \
     enumitem \
     titlesec \
